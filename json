@@ -1,0 +1,23 @@
+runners/
+  runnerId/
+    name
+    phone
+    status (available | busy)
+    currentJobId
+
+orders/
+  orderId/
+    customerId
+    shopId
+    runnerId
+    category
+    weight
+    status (pending | assigned | picked | shopDelivered | completed)
+    timestamps:
+      created
+      assigned
+      picked
+      shopDelivered
+      completed
+    pickupLocation {lat, lng}
+    dropoffLocation {lat, lng}
