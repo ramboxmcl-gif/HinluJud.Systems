@@ -14,10 +14,6 @@ orders/
     weight
     status (pending | assigned | picked | shopDelivered | completed)
     timestamps:
-      created
-      assigned
-      picked
-      shopDelivered
-      completed
+      created, assigned, picked, shopDelivered, completed
     pickupLocation {lat, lng}
     dropoffLocation {lat, lng}
